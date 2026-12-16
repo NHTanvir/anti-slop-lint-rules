@@ -1,0 +1,54 @@
+{
+  "name": "anti-slop-lint-rules",
+  "version": "0.1.0",
+  "description": "ESLint and Oxlint rules that catch AI-generated code smells in TypeScript.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "main": "dist/index.js",
+  "bin": {
+    "anti-slop-lint-rules": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run",
+    "precision": "node --experimental-strip-types scripts/precision.ts"
+  },
+  "peerDependencies": {
+    "eslint": ">=9 <11"
+  },
+  "peerDependenciesMeta": {
+    "eslint": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "@typescript-eslint/parser": "8.75.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "oxlint",
+    "ai-slop",
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "lint"
+  ]
+}
